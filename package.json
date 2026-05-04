@@ -1,5 +1,5 @@
 {
-  "name": "Haven47",
+  "name": "haven47",
   "version": "2.2.1",
   "productName": "Haven47 Launcher",
   "description": "Modded Minecraft Launcher",
@@ -47,6 +47,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dscalzi/HeliosLauncher.git"
+    "url": "https://github.com/byfloxi/Launcher2.git"
   }
 }

@@ -1,8 +1,8 @@
-appId: 'helioslauncher'
-productName: 'Helios Launcher'
+appId: 'haven47'
+productName: 'Haven47 Launcher'
 artifactName: '${productName}-setup-${version}.${ext}'
 
-copyright: 'Copyright © 2018-2026 Daniel Scalzi'
+copyright: 'Copyright © 2026 Haven47'
 
 asar: true
 compression: 'maximum'
@@ -39,11 +39,10 @@ mac:
 # Linux Configuration
 linux: 
   target: 'AppImage'
-  maintainer: 'Daniel Scalzi'
-  vendor: 'Daniel Scalzi'
-  synopsis: 'Modded Minecraft Launcher'
-  description: 'Custom launcher which allows users to join modded servers. All mods, configurations, and updates are handled automatically.'
-  category: 'Game'
+  maintainer: 'ByFloxi'
+  vendor: 'ByFloxi'
+  synopsis: 'Launcher Haven47'
+  description: 'Launcher officiel du serveur Haven47.'
 
 
 directories:
